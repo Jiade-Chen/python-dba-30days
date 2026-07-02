@@ -1,0 +1,20 @@
+Thu Jan 02 08:00:01 2025
+Starting ORACLE instance (normal)
+LICENSE_MAX_SESSION = 0
+Thu Jan 02 08:01:15 2025
+ORA-00600: internal error code, arguments: [kcblasm_1]
+Thu Jan 02 08:05:22 2025
+Database mounted.
+Database opened.
+Thu Jan 02 09:15:44 2025
+ORA-01555: snapshot too old: rollback segment too small
+Thu Jan 02 10:30:11 2025
+Thread 1 advanced to log sequence 245
+Thu Jan 02 11:45:33 2025
+ORA-00060: deadlock detected while waiting for resource
+Thu Jan 02 12:00:00 2025
+Checkpoint completed
+Thu Jan 02 14:22:18 2025
+ORA-04031: unable to allocate memory in shared pool
+Thu Jan 02 15:00:00 2025
+Normal operation resumed

@@ -1,0 +1,7 @@
+=== ORA 錯誤報告 ===
+共發現 4 筆錯誤
+
+1. ORA-00600: internal error code, arguments: [kcblasm_1]
+2. ORA-01555: snapshot too old: rollback segment too small
+3. ORA-00060: deadlock detected while waiting for resource
+4. ORA-04031: unable to allocate memory in shared pool
